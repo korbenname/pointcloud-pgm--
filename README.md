@@ -1,4 +1,5 @@
 # pointcloud-pgm-
+教程已知stl模型生成pcd点云和pgm栅格地图
 使用cloundcompare制作pgm导航地图
 
 第一步从官网下载cloudcompare官网链接:https://www.cloudcompare.org/
